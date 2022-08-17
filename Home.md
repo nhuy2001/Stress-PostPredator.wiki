@@ -35,7 +35,7 @@ Rats were placed at the intersection of the open and closed arms, facing the ope
 <img src="https://user-images.githubusercontent.com/65158199/185032607-314e3cb6-5215-4283-bab1-50e1e099563c.png" width="500"> 
 
 ## 4. Defensive Withdrawal 
-Rats underwent a 5-minute-habituation session prior to testing. The session started with the rat being put inside of a wooden box, then placed against a wall in the arena. A video recording device was used to observe the behavior of each rat for 15 minutes. We monitored the latency to leave the wooden box, total time inside the tube, and the total number of entries into the open arena. 
+Rats underwent a 5-minute-habituation session before testing. The session started with the rat being put inside of a wooden box, then placed against a wall in the arena. A video recording device was used to observe the behavior of each rat for 15 minutes. We monitored the latency to leave the wooden box, total time inside the tube, and the total number of entries into the open arena. 
 
 <img src="https://user-images.githubusercontent.com/65158199/185032754-3848911c-511b-4b85-89b9-55240d305623.png" width="500"> 
 
@@ -44,3 +44,5 @@ Twenty marbles were placed on top of bedding to record rat interactions. Rats we
 
 <img width="500" alt="Marble" src="https://user-images.githubusercontent.com/65158199/185032853-cd6534fe-6eff-42d9-88df-0a9ac9dade18.png">
 
+## Statistical Analysis 
+We ran a one-way ANOVA to examine the difference between sex, condition (i.e., owl group or control group), and task performance.
