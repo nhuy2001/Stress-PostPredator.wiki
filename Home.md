@@ -44,5 +44,5 @@ Twenty marbles were placed on top of bedding to record rat interactions. Rats we
 
 <img width="500" alt="Marble" src="https://user-images.githubusercontent.com/65158199/185032853-cd6534fe-6eff-42d9-88df-0a9ac9dade18.png">
 
-## Statistical Analysis 
+# Statistical Analysis 
 We ran a one-way ANOVA to examine the difference between sex, condition (i.e., owl group or control group), and task performance.
