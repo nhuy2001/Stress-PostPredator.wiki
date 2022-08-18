@@ -14,12 +14,15 @@ Results are inconsistent with male rats in owl condition spending the most time 
 
 Differences across groups are minimal. ANOVA was used to access whether the status of rats differs in the number of times rats exit the wooden box. Rat status did not explain the variance in the number of exits *R<sup>2</sup>* = 0.02, *F*(3,15) = 0.12, *p* = 0.95.
 
-# Elevated Plus Maze 
-## Open Arm Entries 
+# Elevated Plus Maze (WIP)
+## Arm Entries
+### Open Arms 
 <img src="https://user-images.githubusercontent.com/65158199/185291504-1ccfd9be-cd09-445c-bd9f-a81155080fa6.png" width="500">
 
-Reverse trends were observed in male and female open arm entries 
+Reverse trends were observed in male and female open arm entries. ANOVA found rat status did not explain the variance in open arm entries *R<sup>2</sup>* = 0.10, *F*(3,15) = 0.12, *p* = 0.64.
 
 <img src="https://user-images.githubusercontent.com/65158199/185291497-8d37e676-b6ea-439f-ae41-f0288ee7a229.png" width="500">
+
+
 <img src="https://user-images.githubusercontent.com/65158199/185291508-e122cecb-142c-4fbb-9e07-766351eabbe1.png" width="500">
 <img src="https://user-images.githubusercontent.com/65158199/185291506-4cd0a954-4304-4a33-b57d-fec14e4a295d.png" width="500">
