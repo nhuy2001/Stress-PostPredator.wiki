@@ -22,7 +22,7 @@ After six days of owl arena habituation, rats started the owl task. Rats were pl
 <img src="https://user-images.githubusercontent.com/65158199/185031285-3881dec8-fb71-43fc-b8f7-b1af3078a7be.png" width="500"> 
 
 *Owl group - Rats were exposed to a predator stressor (up to 9 times) upon being within 25 cm of the food pellet*
-<img src="https://user-images.githubusercontent.com/65158199/185031484-9e18cf8f-c7c1-4268-a676-5208aa58cd5b.png" width="500"> 
+       <img src="https://user-images.githubusercontent.com/65158199/185031484-9e18cf8f-c7c1-4268-a676-5208aa58cd5b.png" width="500"> 
 
 ## 2. Effort Task 
 After maze habituation, rats began the effort stage where they were placed in a plus-shaped maze, with a  “high arm” containing 2 pellets and a  “low arm” containing 1 pellet; the high arm was counterbalanced between rats. A low ramp was placed in the high reward arm, requiring increased effort to acquire the reward. Once the rat completed 30 trials, with 80% performance or higher in the last 10 trials for 2 consecutive days, they moved on to the medium then high ramp where the process was repeated.
